@@ -2,6 +2,8 @@
 
 **Video walkthrough:** https://www.loom.com/share/cfbf2133a20640ddbc0eba3d01ddeda3
 
+**Figma wireframes:** https://www.figma.com/design/d1kCbZjY1Nmk5OIdpMUbgg/Alert-Triage-Workflow?node-id=0-1&t=31XTRQg5jrEu2lXH-1
+
 ## 1. Problem and user
 
 **Problem:** security engineers get many alerts but little information about each one. Checking and fixing them takes too long, so real risks stay open.
